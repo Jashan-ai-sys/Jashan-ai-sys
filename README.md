@@ -1,212 +1,108 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Jashanprit Singh, AI Engineer. A live phone call card: the customer says the payment failed, the agent replies in Hindi within about a second and sends a payment link." width="100%"/>
-</p>
+<h1><img src="assets/hero.svg" width="100%" alt="Jashanprit Singh, AI Engineer" /></h1>
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=3987E5&center=true&vCenter=true&width=600&lines=AI+Engineer;Voice+agents+on+real+phone+calls;Multi-agent+systems+with+MCP;LLM+inference+%26+routing;Hackathon+builder%2C+production+shipper" alt="Typing summary"/></a>
-</p>
+I’m **Jashanprit Singh**, an AI engineer and B.Tech CSE student (class of 2027). I build voice agents for calls in Hindi and English, multi-agent systems with MCP, and software that routes and schedules LLM requests.
 
-<p align="center">
-  <a href="https://jashan-ai-sys.github.io/"><img src="https://img.shields.io/badge/Portfolio-jashan--ai--sys.github.io-0d1117?style=flat-square&logo=githubpages&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/jashanprit-singh-"><img src="https://img.shields.io/badge/LinkedIn-jashanprit--singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:singhjashanprit86@gmail.com"><img src="https://img.shields.io/badge/Email-singhjashanprit86%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
+**[Portfolio](https://jashan-ai-sys.github.io/)** · [LinkedIn](https://www.linkedin.com/in/jashanprit-singh-) · [Email](mailto:singhjashanprit86@gmail.com)
 
----
+## Featured projects
 
-<p align="center">
-  <img src="assets/terminal.svg" alt="whoami: Jashanprit Singh, AI Engineer, B.Tech CSE 2027. Focus: voice agents on real phone calls, multi-agent systems with MCP, LLM inference. Shipped: dunning-agent, inference-gateway, shopwave-agents, sales-call-intel, pharmaconnect, agentic-honeypot." width="100%"/>
-</p>
+### [Dunning Agent](https://github.com/Jashan-ai-sys/dunning-agent)
 
-<p align="center">🌐 <b>Portfolio:</b> <a href="https://jashan-ai-sys.github.io/">jashan-ai-sys.github.io</a>: case studies and how to hire me for AI voice agents, chatbots and automation</p>
+When a subscription payment fails, the agent can call the customer in Hindi and send a payment link during the call. On one production call, I measured **about 1.13 seconds** between the customer’s last word and the agent’s reply.
 
----
-
-## 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📞 [Dunning Agent](https://github.com/Jashan-ai-sys/dunning-agent)
-**Voice AI for revenue recovery** · Razorpay AI Buildathon
-
-Detects failed subscription payments and **calls customers in Hindi** over Twilio. During the call it can send a payment link or re-authorise a mandate. It runs live on Cloud Run, with **~1.13 s** from the moment the customer stops speaking to the agent's reply.
-
-`Pipecat` `Twilio` `Gemini` `MCP` `Cloud Run`
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ [Inference Gateway](https://github.com/Jashan-ai-sys/inference-gateway)
-**LLM routing + scheduling** · in progress
-
-An OpenAI-compatible gateway in front of vLLM and hosted APIs. Its router picks the backend from cost, quality and predicted latency, and its scheduler orders requests by deadline, tenant fairness and KV-cache headroom. A benchmark on an L4 GPU is in progress.
-
-`vLLM` `FastAPI` `Prometheus` `Terraform` `AWS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [ShopWave Multi-Agent Support](https://github.com/Jashan-ai-sys/ShopWave-MultiAgent-Customer-Support-System)
-**Agentic customer support** · Ksolves Agentic AI Hackathon
-
-A self-correcting pipeline that runs risk analysis, then a planner, a validator, an MCP executor and a responder, with a reflection loop when a tool fails and a dead-letter queue.
-
-`Gemini` `MCP` `Python`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [AI Sales Call Intelligence](https://github.com/Jashan-ai-sys/AI-Sales-Call-Intelligence-System)
-**Speech → insights**
-
-Turns a call recording into a transcript, extracts intent, sentiment and objections, flags "magic moments", writes LLM coaching and runs a RAG search over past calls.
-
-`Whisper` `spaCy` `Llama 3.3` `ChromaDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💊 [PharmaConnect](https://github.com/Jashan-ai-sys/pharmaconnect-prototype)
-**Pharmacy platform** · Centific Hackathon
-
-A POS with role-based access, FEFO stock depletion and atomic billing. When a drug is out of stock, an AI engine suggests a substitute for the pharmacist to approve.
-
-`FastAPI` `SQLAlchemy` `JWT`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍯 [Agentic Honey-Pot](https://github.com/Jashan-ai-sys/Agentic-Honey-Pot-for-Scam-Detection-Intelligence-Extraction)
-**Scam intelligence** · GUVI Hackathon
-
-A persona agent that keeps scammers talking and extracts their UPI IDs, URLs and phone numbers for reporting.
-
-`FastAPI` `LLM agents`
-
-</td>
-</tr>
-</table>
+*Razorpay AI Buildathon* · `Pipecat` `Twilio` `Gemini` `MCP` `Cloud Run`
 
 <details>
-<summary><b>More repos</b></summary>
-<br/>
+<summary><strong>Call latency and safeguards</strong></summary>
 
-| Project | What it is |
-|---|---|
-| [Portfolio](https://github.com/Jashan-ai-sys/Jashan-ai-sys.github.io) | My freelance site for AI voice agents, chatbots and automation (React, Tailwind, three.js) |
-| [LeetCode → GitHub](https://github.com/Jashan-ai-sys/LeetCode-to-GitHub-Automation) | Syncs my accepted LeetCode submissions to GitHub, sorted by difficulty |
-| [Telecom Revenue Analysis](https://github.com/Jashan-ai-sys/Telecom-Customer-Billing-and-Revenue-Analysis) | Revenue drivers, service bundling, hypothesis tests and outliers (Pandas, SciPy, statsmodels) |
+The agent runs on Cloud Run. In the logs from that call on September 4, 2026, the longest median wait was **0.553 seconds** for Gemini’s first token. The stages overlap, so their medians don’t add up to the total.
+
+<img src="assets/voice-latency.svg" width="100%" alt="Median times by stage on one Hindi call. Speech recognition took 0.396 s to first byte, turn detection 0.173 s, Gemini 0.553 s to first token and speech synthesis 0.209 s to first audio." />
+
+- The **conversation graph** limits which step the model can choose next.
+- The **MCP tools** take no arguments. The server supplies the case ID, so the model can’t select another customer’s case.
+- **PostgreSQL row locks** keep two workers from claiming the same case at once. A concurrency test checks this with `FOR UPDATE SKIP LOCKED`.
+
+The agent can also send a mandate reauthorisation link. The project documents [a Razorpay account setting that prevents the page from opening](https://github.com/Jashan-ai-sys/dunning-agent#known-gaps).
 
 </details>
 
----
+### [Inference Gateway](https://github.com/Jashan-ai-sys/inference-gateway)
 
-## 🔍 Deep dives
+I built an OpenAI-compatible gateway that routes requests between vLLM and hosted APIs. If a local GPU is too busy to meet a request’s deadline, the router can send it to a hosted model.
 
-<details>
-<summary><b>📞 Dunning Agent: where the 1.13 s goes</b></summary>
-<br/>
-<p align="center">
-  <img src="assets/voice-latency.svg" alt="Per-stage p50 latency: STT first byte 0.396 s, turn detection 0.173 s, LLM first token 0.553 s, TTS first audio 0.209 s; about 1.13 s from customer silence to agent reply" width="100%"/>
-</p>
-
-- **The model can't invent an outcome.** The conversation is a graph. The LLM picks an edge label, and the code refuses any label that isn't legal at the current node.
-- **The agent can't name a case.** Its MCP tools take no arguments, and the code injects the case where the model can't reach it.
-- **Nobody is called twice about the same debt.** This is enforced with `FOR UPDATE SKIP LOCKED` and a concurrency test.
-
-</details>
+*In progress* · `vLLM` `FastAPI` `Prometheus`
 
 <details>
-<summary><b>⚡ Inference Gateway: how a request is placed</b></summary>
-<br/>
+<summary><strong>Routing and scheduling</strong></summary>
+
+The scheduler tells the router how long a request would wait in each queue. The router uses that estimate to predict time to first token and weighs it against cost and quality. The scheduler balances deadlines, fair access across tenants and available KV cache.
 
 ```mermaid
-flowchart LR
-    C([Client<br/>OpenAI API]) --> A[Analyzer<br/>tokens · class · deadline]
-    A --> R{Model Router<br/>filter → predict TTFT → rank}
-    R -->|chosen backend| S[Workload Scheduler<br/>class queues · VTC fairness<br/>aging · KV admission]
-    S -. "queue_wait(b, class)" .-> R
-    S --> D[Dispatcher<br/>streaming · backpressure<br/>circuit breaker]
-    D --> G1[(vLLM<br/>Qwen3-1.7B)]
-    D --> G2[(vLLM<br/>Qwen3-8B-AWQ)]
-    D --> H[(Hosted<br/>Groq · Gemini)]
-    G1 & G2 -. "/metrics every 1 s" .-> T[Telemetry<br/>TTFT / TPOT EWMAs]
-    T -.-> R
+flowchart TD
+    A[Chat completion request] --> R[Router selects a backend]
+    R --> S[Scheduler estimates wait time]
+    S -.-> R
+    S --> D[Streaming dispatcher]
+    D --> V[Local vLLM]
+    D --> H[Hosted API]
 ```
 
-The router reads the scheduler's predicted queue wait. When an interactive request would miss its deadline on the local GPU, it overflows to a hosted API. The gateway core is merged with 133 tests. The benchmark compares six places scheduling could live, from FIFO passthrough to vLLM-native priority to separate replica pools, and its results will be published with confidence intervals.
+The dispatcher handles backpressure and uses a circuit breaker. The gateway tracks latency and polls vLLM for load and cache usage. The design pairs local Qwen3 models (1.7B and 8B-AWQ) with Groq and Gemini as hosted options.
+
+I tested the [gateway core](https://github.com/Jashan-ai-sys/inference-gateway/pull/1) against a simulator. The [benchmark plan](https://github.com/Jashan-ai-sys/inference-gateway/blob/main/docs/superpowers/specs/2026-10-19-inference-gateway-design.md) covers six scheduling strategies, including FIFO, vLLM priority scheduling and separate replica pools, on an AWS L4 GPU provisioned with Terraform.
 
 </details>
 
----
+### [ShopWave Multi-Agent Support](https://github.com/Jashan-ai-sys/ShopWave-MultiAgent-Customer-Support-System)
 
-## 🛠️ Tech stack
+ShopWave checks each support ticket for risk. Agents plan and validate the next steps, run tools through MCP and draft a reply. If a tool fails, the agents can revise the plan or send the ticket to a dead-letter queue.
 
-**AI & LLMs**<br/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFCC00?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LlamaIndex-0d1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-FF5733?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/vLLM-0d1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+*Ksolves Agentic AI Hackathon* · `Python` `Gemini` `MCP`
 
-**Voice AI**<br/>
-<img src="https://img.shields.io/badge/Pipecat-0d1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STT%20%C2%B7%20TTS%20%C2%B7%20VAD-0d1117?style=for-the-badge"/>
+## More projects
 
-**Backend**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+**[AI Sales Call Intelligence](https://github.com/Jashan-ai-sys/AI-Sales-Call-Intelligence-System)** turns call recordings into transcripts with Whisper and coaching notes with Llama 3.3. It tracks intent, sentiment, objections and turning points, and uses ChromaDB for RAG search across past calls.
 
-**Cloud & ops**<br/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Bedrock-232F3E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+**[PharmaConnect](https://github.com/Jashan-ai-sys/pharmaconnect-prototype)** is a pharmacy point-of-sale prototype with role-based access, built for the Centific Hackathon. Each sale updates billing and stock in one transaction, using the earliest-expiring batches first (FEFO). If a drug is out of stock, AI suggests a substitute for the pharmacist to approve.
 
-**ML & data**<br/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+**[Agentic Honey-Pot](https://github.com/Jashan-ai-sys/Agentic-Honey-Pot-for-Scam-Detection-Intelligence-Extraction)** flags scam messages by keyword, replies in character and extracts UPI IDs, URLs and phone numbers for reporting. Built with FastAPI for the GUVI Hackathon.
 
----
+<details>
+<summary><strong>Three more repositories</strong></summary>
 
-## 📈 GitHub activity
+- [Portfolio source](https://github.com/Jashan-ai-sys/Jashan-ai-sys.github.io) — My freelance site, built with React, Tailwind CSS and Three.js.
+- [LeetCode → GitHub](https://github.com/Jashan-ai-sys/LeetCode-to-GitHub-Automation) — Syncs accepted submissions to GitHub and sorts them by difficulty.
+- [Telecom Revenue Analysis](https://github.com/Jashan-ai-sys/Telecom-Customer-Billing-and-Revenue-Analysis) — Explores revenue drivers, service bundles and outliers using hypothesis tests, pandas, SciPy and statsmodels.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jashan-ai-sys&theme=github-dark-blue&hide_border=true&border_radius=12" alt="GitHub streak" height="170"/>
-</p>
+</details>
+
+## Tools I use
+
+- **Voice** · Pipecat, Twilio, Whisper, speech recognition, speech synthesis and voice activity detection
+- **Models and agents** · PyTorch, Hugging Face, vLLM, LangChain, LlamaIndex, MCP, RAG, FAISS
+- **Backend** · Python, FastAPI, Django, SQLAlchemy, JWT, PostgreSQL, MySQL, C++, TypeScript
+- **Infrastructure** · AWS, Bedrock, Google Cloud, Docker, Terraform, Prometheus, GitHub Actions
+- **ML and data** · TensorFlow, scikit-learn, spaCy, pandas, NumPy
+
+## Contact
+
+My [freelance portfolio](https://jashan-ai-sys.github.io/) covers voice agents, chatbots and automation, with case studies and contact details.
+
+**[singhjashanprit86@gmail.com](mailto:singhjashanprit86@gmail.com)**<br />
+[Connect on LinkedIn](https://www.linkedin.com/in/jashanprit-singh-)
+
+<details>
+<summary>View profile artwork at full size</summary>
+
+- [Live call card](assets/hero.svg)
+- [Call latency chart](assets/voice-latency.svg)
+- [Original terminal animation](assets/terminal.svg)
+
+</details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake.svg"/>
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/Jashan-ai-sys/Jashan-ai-sys/output/snake-dark.svg" width="100%" alt="Animated snake tracing my GitHub contributions" />
 </picture>
-
----
-
-<p align="center">
-  <b>Let's build something.</b><br/><br/>
-  <a href="https://jashan-ai-sys.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-jashan--ai--sys.github.io-3987e5?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/jashanprit-singh-"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:singhjashanprit86@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
